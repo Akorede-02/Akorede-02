@@ -6,13 +6,16 @@ I'm a **Machine Learning Engineer** focused on building practical ML systems and
 
 ## Selected projects
 
-1. **[BTC 5-Minute Direction Prediction](https://github.com/Akorede-02/btc-5m-direction-prediction)**  
+1. **[BTC 10-Second Order Book Prediction](https://github.com/Akorede-02/btc-10s-order-book-prediction)**  
+   Predicted BTC mid-price direction 10 seconds ahead using top-five order-book features, comparing a majority-class baseline, Logistic Regression, and XGBoost with walk-forward validation and cross-day evaluation.
+
+2. **[BTC 5-Minute Direction Prediction](https://github.com/Akorede-02/btc-5m-direction-prediction)**  
    Compared Logistic Regression and XGBoost for short-horizon BTC direction prediction using leakage-aware walk-forward validation.
 
-2. **[Nigerian Bank Fraud Detection](https://github.com/Akorede-02/nigerian-bank-fraud-detection)**  
+3. **[Nigerian Bank Fraud Detection](https://github.com/Akorede-02/nigerian-bank-fraud-detection)**  
    Analyzed 5 million synthetic banking transactions, comparing four models and using feature ablation to investigate a dominant nighttime fraud pattern.
 
-3. **[Medical Insurance Cost Prediction](https://github.com/Akorede-02/medical-insurance-cost-prediction)**  
+4. **[Medical Insurance Cost Prediction](https://github.com/Akorede-02/medical-insurance-cost-prediction)**  
    Improved a Linear Regression model from 0.784 to 0.869 test R² through nonlinear and interaction feature engineering.
 
 ## Opportunities
