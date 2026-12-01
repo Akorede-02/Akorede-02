@@ -20,7 +20,7 @@ I'm a **Machine Learning Engineer** focused on building practical ML systems and
 
 ## Certifications
 
-- [Coursera certificate](https://coursera.org/share/86dc273880e6487324a936a56e1e62d4)
+- **[Machine Learning Specialization](https://coursera.org/share/86dc273880e6487324a936a56e1e62d4)** — DeepLearning.AI & Stanford Online (December 2026)
 
 ## Opportunities
 
