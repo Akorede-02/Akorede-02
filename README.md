@@ -18,6 +18,10 @@ I'm a **Machine Learning Engineer** focused on building practical ML systems and
 4. **[Medical Insurance Cost Prediction](https://github.com/Akorede-02/medical-insurance-cost-prediction)**  
    Improved a Linear Regression model from 0.784 to 0.869 test R² through nonlinear and interaction feature engineering.
 
+## Certifications
+
+- [Coursera certificate](https://coursera.org/share/86dc273880e6487324a936a56e1e62d4)
+
 ## Opportunities
 
 Open to junior Machine Learning Engineer roles and internships, particularly in applied ML, time series, and data-driven systems.
